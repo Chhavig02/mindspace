@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Implementation Variations | MindSpace</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-4 fade-up">
+                <h1>Implementation Variations</h1>
+                <p>A reflection on the evolution of MindSpace from proposal to final product.</p>
+            </div>
+
+            <div class="timeline" style="max-width: 800px; margin: 0 auto;">
+                <!-- Variation 1 -->
+                <div class="glass-card mb-4 fade-up">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px;">
+                        <h3>1. Design Language Evolution</h3>
+                        <span class="badge badge-primary">UX Improvement</span>
+                    </div>
+                    <p><strong>Original Proposal:</strong> A standard material design approach with solid colors.</p>
+                    <p class="mt-2"><strong>Final Implementation:</strong> Shifted to a <strong>Glassmorphic aesthetic</strong>. Using semi-transparent surfaces with backdrop filters creates a sense of depth and "lightness" that aligns better with a mental wellness theme, reducing visual weight and anxiety for the user.</p>
+                </div>
+
+                <!-- Variation 2 -->
+                <div class="glass-card mb-4 fade-up">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px;">
+                        <h3>2. Technical Constraints: Async/Await</h3>
+                        <span class="badge badge-accent">Technical Change</span>
+                    </div>
+                    <p><strong>Original Proposal:</strong> Modern ES6+ async/await for all API calls.</p>
+                    <p class="mt-2"><strong>Final Implementation:</strong> Strict adherence to <strong>.then().catch() promise patterns</strong> as per assessment requirements. This demonstrated a deeper understanding of the underlying Promise object and ensured compatibility across all modular JS components.</p>
+                </div>
+
+                <!-- Variation 3 -->
+                <div class="glass-card mb-4 fade-up">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px;">
+                        <h3>3. Responsive Navigation</h3>
+                        <span class="badge badge-secondary">Accessibility</span>
+                    </div>
+                    <p><strong>Original Proposal:</strong> Standard horizontal menu for all screens.</p>
+                    <p class="mt-2"><strong>Final Implementation:</strong> Implemented a <strong>dynamic mobile-first toggle menu</strong> with ARIA labels. This significantly improved the accessibility and usability for students accessing the hub on tablets and mobile devices during transit.</p>
+                </div>
+
+                <!-- Variation 4 -->
+                <div class="glass-card mb-4 fade-up">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px;">
+                        <h3>4. Feedback Loops</h3>
+                        <span class="badge badge-primary">Feature Enhancement</span>
+                    </div>
+                    <p><strong>Original Proposal:</strong> Static form submission.</p>
+                    <p class="mt-2"><strong>Final Implementation:</strong> Added <strong>multi-state feedback (Loading, Success, Error)</strong>. Providing immediate visual confirmation (Skeleton loaders and Success modals) reduces student uncertainty and builds trust in the platform.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/ui.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            Components.renderNavbar('variations');
+            Components.renderFooter();
+        });
+    </script>
+</body>
+</html>

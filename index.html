@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MindSpace - A dedicated mental wellness and productivity hub for university students to manage stress and stay focused.">
+    <title>MindSpace | Focus, Balance & Mental Wellness</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content fade-up">
+                <span class="badge badge-primary mb-2">#1 Student Wellness Hub</span>
+                <h1>Your Safe Space for <span class="text-primary">Focus</span>, Balance & Mental Wellness</h1>
+                <p>MindSpace helps university students manage academic pressure, track productivity, and maintain a healthy state of mind through expert-backed tools.</p>
+                <div class="hero-btns mt-4">
+                    <a href="form.html" class="btn btn-primary">Get Started Free</a>
+                    <a href="extension.html" class="btn btn-secondary">Explore Tools</a>
+                </div>
+            </div>
+            <div class="hero-image fade-up">
+                <img src="assets/illustrations/hero.png" alt="Student finding balance" class="floating-animation">
+                <div class="floating-card glass-card">
+                    <i class="fas fa-check-circle text-success"></i>
+                    <div>
+                        <strong>Daily Goal Met!</strong>
+                        <p>Focus session: 45m</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative elements -->
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </header>
+
+    <!-- Stats Section -->
+    <section class="stats-section section-padding">
+        <div class="container">
+            <div class="grid grid-3">
+                <div class="stat-card glass-card fade-up">
+                    <h3>70%</h3>
+                    <p>of students report feeling stressed during exams.</p>
+                </div>
+                <div class="stat-card glass-card fade-up" style="transition-delay: 0.1s;">
+                    <h3>45%</h3>
+                    <p>increase in productivity with Pomodoro techniques.</p>
+                </div>
+                <div class="stat-card glass-card fade-up" style="transition-delay: 0.2s;">
+                    <h3>12k+</h3>
+                    <p>students actively tracking wellness on MindSpace.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-4 fade-up">
+                <h2>Designed for the Modern Student</h2>
+                <p>Everything you need to survive and thrive during your university years.</p>
+            </div>
+            <div class="grid grid-3">
+                <div class="feature-item fade-up">
+                    <div class="feature-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Wellness Check-ins</h3>
+                    <p>Track your mood, sleep, and stress levels daily to identify patterns and triggers.</p>
+                </div>
+                <div class="feature-item fade-up">
+                    <div class="feature-icon"><i class="fas fa-stopwatch"></i></div>
+                    <h3>FocusFlow Timer</h3>
+                    <p>Utilize our advanced Pomodoro timer to stay deep in your study sessions.</p>
+                </div>
+                <div class="feature-item fade-up">
+                    <div class="feature-icon"><i class="fas fa-users"></i></div>
+                    <h3>Community Support</h3>
+                    <p>Connect with peers who understand the pressure and share productivity tips.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section section-padding">
+        <div class="container">
+            <div class="grid grid-2">
+                <div class="testimonial-content fade-up">
+                    <h2>What Students Are Saying</h2>
+                    <p>MindSpace has transformed how thousands of students approach their academic life.</p>
+                    <div class="testimonial-card glass-card mt-4">
+                        <p>"The Wellness Check-in feature helped me realize I wasn't getting enough sleep during midterms. Since adjusting my routine, my grades have actually improved!"</p>
+                        <div class="testimonial-author mt-2">
+                            <strong>Sarah J.</strong>
+                            <span>Final Year Psychology Student</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-image fade-up">
+                    <!-- Placeholder or another illustration -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section-padding">
+        <div class="container">
+            <h2 class="text-center mb-4 fade-up">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item glass-card mb-2 fade-up">
+                    <div class="faq-question">Is MindSpace free for all students?</div>
+                    <div class="faq-answer">Yes, our core wellness and productivity tools are completely free for university students worldwide.</div>
+                </div>
+                <div class="faq-item glass-card mb-2 fade-up">
+                    <div class="faq-question">How does the community feed work?</div>
+                    <div class="faq-answer">It's a curated space where students share motivation, study hacks, and mental health resources anonymously or publicly.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="js/ui.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            Components.renderNavbar('home');
+            Components.renderFooter();
+        });
+    </script>
+</body>
+</html>

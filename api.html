@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Feed | MindSpace</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-4 fade-up">
+                <h1>Community Insights</h1>
+                <p>Learn from fellow students sharing their wellness tips and productivity hacks.</p>
+            </div>
+
+            <div class="api-controls fade-up">
+                <input type="text" id="search-input" class="search-input" placeholder="Search insights...">
+                <div class="filter-group" style="display: flex; gap: 15px;">
+                    <select id="sort-select" class="form-select" style="width: auto;">
+                        <option value="newest">Newest First</option>
+                        <option value="oldest">Oldest First</option>
+                        <option value="alphabetical">A-Z</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="posts-grid" class="grid grid-3">
+                <!-- Skeleton Skeletons -->
+                <div class="glass-card api-card">
+                    <div class="skeleton" style="height: 24px; width: 80%; margin-bottom: 15px;"></div>
+                    <div class="skeleton" style="height: 16px; width: 100%; margin-bottom: 10px;"></div>
+                    <div class="skeleton" style="height: 16px; width: 100%; margin-bottom: 10px;"></div>
+                    <div class="skeleton" style="height: 16px; width: 60%; margin-bottom: 20px;"></div>
+                    <div class="card-footer">
+                        <div class="skeleton" style="height: 20px; width: 40%;"></div>
+                        <div class="skeleton" style="height: 20px; width: 20%;"></div>
+                    </div>
+                </div>
+                <!-- Repeated skeletons -->
+                <div class="glass-card api-card">
+                    <div class="skeleton" style="height: 24px; width: 80%; margin-bottom: 15px;"></div>
+                    <div class="skeleton" style="height: 16px; width: 100%; margin-bottom: 10px;"></div>
+                    <div class="skeleton" style="height: 16px; width: 100%; margin-bottom: 10px;"></div>
+                    <div class="skeleton" style="height: 16px; width: 60%; margin-bottom: 20px;"></div>
+                    <div class="card-footer">
+                        <div class="skeleton" style="height: 20px; width: 40%;"></div>
+                        <div class="skeleton" style="height: 20px; width: 20%;"></div>
+                    </div>
+                </div>
+                <div class="glass-card api-card">
+                    <div class="skeleton" style="height: 24px; width: 80%; margin-bottom: 15px;"></div>
+                    <div class="skeleton" style="height: 16px; width: 100%; margin-bottom: 10px;"></div>
+                    <div class="skeleton" style="height: 16px; width: 100%; margin-bottom: 10px;"></div>
+                    <div class="skeleton" style="height: 16px; width: 60%; margin-bottom: 20px;"></div>
+                    <div class="card-footer">
+                        <div class="skeleton" style="height: 20px; width: 40%;"></div>
+                        <div class="skeleton" style="height: 20px; width: 20%;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4 fade-up">
+                <button id="load-more-btn" class="btn btn-secondary">Load More Insights</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/ui.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/api.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            Components.renderNavbar('api');
+            Components.renderFooter();
+        });
+    </script>
+</body>
+</html>

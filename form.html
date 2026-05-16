@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wellness Check-in | MindSpace</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-4 fade-up">
+                <h1>Wellness Check-in</h1>
+                <p>Take a moment to reflect on your day. This data helps you track your journey.</p>
+            </div>
+
+            <div class="form-container glass-card fade-up">
+                <form id="wellness-form">
+                    <div class="grid grid-2">
+                        <div class="form-group">
+                            <label for="fullName" class="form-label">Full Name</label>
+                            <input type="text" id="fullName" name="fullName" class="form-input" placeholder="Enter your name" required>
+                            <span class="error-message">Please enter your name.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Student Email</label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="your@uni.edu" required>
+                            <span class="error-message">Please enter a valid email.</span>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-2">
+                        <div class="form-group">
+                            <label for="mood" class="form-label">Current Mood</label>
+                            <select id="mood" name="mood" class="form-select" required>
+                                <option value="" disabled selected>Select mood</option>
+                                <option value="calm">Calm & Peaceful</option>
+                                <option value="focused">Highly Focused</option>
+                                <option value="stressed">A Bit Stressed</option>
+                                <option value="exhausted">Exhausted / Burned Out</option>
+                                <option value="motivated">Motivated & Happy</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="stressLevel" class="form-label">Stress Level (1-10)</label>
+                            <input type="range" id="stressLevel" name="stressLevel" min="1" max="10" step="1" class="form-input">
+                            <div class="range-labels" style="display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--muted-text);">
+                                <span>Low</span>
+                                <span>Moderate</span>
+                                <span>High</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-3">
+                        <div class="form-group">
+                            <label for="sleepHours" class="form-label">Sleep (Hours)</label>
+                            <input type="number" id="sleepHours" name="sleepHours" class="form-input" min="0" max="24" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="studyHours" class="form-label">Study (Hours)</label>
+                            <input type="number" id="studyHours" name="studyHours" class="form-input" min="0" max="24" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="dailyGoal" class="form-label">Daily Goal Met?</label>
+                            <div style="display: flex; gap: 10px; margin-top: 10px;">
+                                <label><input type="radio" name="dailyGoal" value="yes" required> Yes</label>
+                                <label><input type="radio" name="dailyGoal" value="no"> No</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="journal" class="form-label">Quick Reflection (Journal)</label>
+                        <textarea id="journal" name="journal" class="form-textarea" rows="4" placeholder="How are you really feeling today?"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+                            <input type="checkbox" name="consent" required>
+                            <span style="font-size: 0.9rem; color: var(--muted-text);">I agree to the privacy policy and data usage terms.</span>
+                        </label>
+                    </div>
+
+                    <button type="submit" id="submit-btn" class="btn btn-primary w-full mt-2" style="width: 100%;">
+                        Submit Check-in
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay">
+        <div class="spinner"></div>
+        <h3>Saving your reflections...</h3>
+        <p>Please wait while we sync your data.</p>
+    </div>
+
+    <!-- Success Modal/Toast Placeholder -->
+    <div id="success-message" class="glass-card" style="display: none; position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 3000; text-align: center; max-width: 400px;">
+        <i class="fas fa-check-circle" style="font-size: 3rem; color: var(--success); margin-bottom: 20px;"></i>
+        <h2>Great Job!</h2>
+        <p>Your wellness data has been recorded successfully. Remember to take a break if you need it.</p>
+        <button class="btn btn-primary mt-2" onclick="location.reload()">New Check-in</button>
+    </div>
+
+    <script src="js/ui.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/form.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            Components.renderNavbar('form');
+            Components.renderFooter();
+        });
+    </script>
+</body>
+</html>

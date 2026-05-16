@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow Toolkit | MindSpace</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-4 fade-up">
+                <h1>FocusFlow Toolkit</h1>
+                <p>Advanced productivity tools designed to keep you in the zone.</p>
+            </div>
+
+            <div class="grid grid-2">
+                <!-- Pomodoro Timer -->
+                <div class="glass-card fade-up">
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <h3>Pomodoro Timer</h3>
+                        <span id="timer-label" class="badge badge-primary">Focus Session</span>
+                    </div>
+                    <div class="timer-display" id="timer-display">25:00</div>
+                    <div class="progress-bar mb-2">
+                        <div id="timer-progress" class="progress-fill"></div>
+                    </div>
+                    <div style="display: flex; gap: 15px; justify-content: center;">
+                        <button id="timer-start" class="btn btn-primary"><i class="fas fa-play"></i> Start</button>
+                        <button id="timer-reset" class="btn btn-secondary"><i class="fas fa-undo"></i> Reset</button>
+                    </div>
+                    <div class="mt-4" style="text-align: center; color: var(--muted-text); font-size: 0.9rem;">
+                        <p>Currently on: <span id="session-count">0</span> sessions today</p>
+                    </div>
+                </div>
+
+                <!-- Task Checklist -->
+                <div class="glass-card fade-up" style="transition-delay: 0.1s;">
+                    <h3>Daily Focus Tasks</h3>
+                    <p class="muted-text mb-2">Small steps lead to big achievements.</p>
+                    
+                    <div class="todo-input-group" style="display: flex; gap: 10px; margin-bottom: 20px;">
+                        <input type="text" id="todo-input" class="form-input" placeholder="What needs to be done?">
+                        <button id="todo-add" class="btn btn-primary"><i class="fas fa-plus"></i></button>
+                    </div>
+
+                    <ul id="todo-list" class="todo-list" style="max-height: 300px; overflow-y: auto;">
+                        <!-- Tasks injected here -->
+                    </ul>
+                </div>
+            </div>
+
+            <div class="grid grid-3 mt-4">
+                <!-- Breathing Exercise -->
+                <div class="glass-card fade-up">
+                    <h3>Breathing Break</h3>
+                    <p class="muted-text mb-2">Feeling overwhelmed? Take 60 seconds.</p>
+                    <div id="breathing-circle" class="breathing-circle-container" style="display: flex; justify-content: center; padding: 20px;">
+                        <div class="circle" style="width: 100px; height: 100px; background: var(--primary-light); border-radius: 50%; opacity: 0.5;"></div>
+                    </div>
+                    <button id="start-breathing" class="btn btn-secondary w-full" style="width: 100%;">Start Breathing</button>
+                </div>
+
+                <!-- Daily Quote -->
+                <div class="glass-card fade-up" style="transition-delay: 0.1s;">
+                    <h3>Daily Inspiration</h3>
+                    <div id="quote-container" style="height: 150px; display: flex; align-items: center; justify-content: center; text-align: center;">
+                        <p id="daily-quote" style="font-style: italic; font-size: 1.1rem;">"The secret of getting ahead is getting started."</p>
+                    </div>
+                    <button id="new-quote" class="btn btn-secondary w-full" style="width: 100%;">New Quote</button>
+                </div>
+
+                <!-- Progress Tracker -->
+                <div class="glass-card fade-up" style="transition-delay: 0.2s;">
+                    <h3>Progress Stats</h3>
+                    <div style="margin-top: 20px;">
+                        <div class="stat-item mb-2">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                <span>Task Completion</span>
+                                <span id="task-percent">0%</span>
+                            </div>
+                            <div class="progress-bar"><div id="task-progress" class="progress-fill" style="background: var(--success);"></div></div>
+                        </div>
+                        <div class="stat-item">
+                            <div style="display: flex; justify-content: space-between; margin-bottom: 5px;">
+                                <span>Focus Intensity</span>
+                                <span id="intensity-val">75%</span>
+                            </div>
+                            <div class="progress-bar"><div id="intensity-progress" class="progress-fill" style="width: 75%; background: var(--accent);"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .todo-list li {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+            transition: var(--transition-base);
+        }
+        .todo-list li:hover { background: rgba(108, 99, 255, 0.05); }
+        .todo-list li.completed span { text-decoration: line-through; color: var(--muted-text); }
+        .todo-list .delete-todo { color: var(--error); cursor: pointer; }
+        
+        .circle {
+            transition: transform 4s ease-in-out;
+        }
+        .circle.expand { transform: scale(1.8); }
+    </style>
+
+    <script src="js/ui.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/timer.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            Components.renderNavbar('extension');
+            Components.renderFooter();
+        });
+    </script>
+</body>
+</html>

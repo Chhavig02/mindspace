@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Reflection | MindSpace</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header text-center mb-4 fade-up">
+                <h1>AI Reflection</h1>
+                <p>An honest look at the role of Artificial Intelligence in the creation of MindSpace.</p>
+            </div>
+
+            <main class="about-content" style="max-width: 900px;">
+                <div class="grid grid-2">
+                    <div class="glass-card fade-up">
+                        <h3><i class="fas fa-robot text-primary"></i> How AI Was Used</h3>
+                        <p class="mt-2">AI served as a <strong>pair-programmer and design consultant</strong>. It helped brainstorm the color palette (#6C63FF, #A084E8) to ensure high contrast and calming vibes. It assisted in generating structural boilerplate and complex CSS animations like the glassmorphism effects.</p>
+                    </div>
+                    <div class="glass-card fade-up" style="transition-delay: 0.1s;">
+                        <h3><i class="fas fa-user-check text-success"></i> Verification Process</h3>
+                        <p class="mt-2">Every line of code was <strong>manually reviewed and tested</strong>. Specifically, the Promise-based fetch patterns were refactored from initial AI suggestions to ensure they met the strict non-async/await criteria of the assessment.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card mt-4 fade-up">
+                    <h3>Manual Modifications & Design Decisions</h3>
+                    <p class="mt-2">While AI provided the foundation, the following were manual student contributions:</p>
+                    <ul class="mt-2" style="list-style: disc; padding-left: 20px;">
+                        <li class="mb-1"><strong>Accessibility Audit:</strong> Manually checking ARIA labels and keyboard focus states across all 7 pages.</li>
+                        <li class="mb-1"><strong>Responsive Fine-tuning:</strong> Adjusting media queries in <code>pages.css</code> to ensure the hero section looks perfect on specific tablet resolutions.</li>
+                        <li class="mb-1"><strong>Content Strategy:</strong> Writing all student-centric copy, testimonials, and mission statements to ensure a consistent, empathetic tone.</li>
+                    </ul>
+                </div>
+
+                <div class="quote-box fade-up">
+                    "The challenge wasn't getting the AI to write code, but ensuring the code reflected the human empathy required for a mental wellness platform."
+                </div>
+
+                <div class="glass-card fade-up">
+                    <h3>Ethical Considerations</h3>
+                    <p>Using AI for a university project requires transparency. I used AI as an efficiency tool, not a replacement for understanding. By debugging the AI's logic (especially in the Pomodoro timer's state management), I gained a deeper understanding of modular JavaScript architecture than I would have by following a static tutorial.</p>
+                </div>
+            </main>
+        </div>
+    </section>
+
+    <script src="js/ui.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            Components.renderNavbar('reflection');
+            Components.renderFooter();
+        });
+    </script>
+</body>
+</html>
